@@ -19,8 +19,8 @@ jobs:
         uses: actions/checkout@v2
          
       # Runs AppScan Step
-      - name: Run AppScan SAST scan
-        uses: HCL-TECH-SOFTWARE/appscan-sast-action@v1.0.6
+      - name: Run AppScan SAST SCA scan
+        uses: HCL-TECH-SOFTWARE/appscan-sast-action@v1.1.0
         with:
           asoc_key: ${{secrets.ASOC_API_KEY}}
           asoc_secret: ${{secrets.ASOC_API_SECRET}}
